@@ -1,0 +1,38 @@
+Name: blockno1
+Trigger:
+  TriggerSourceContract: NA
+  TriggerChainID: 137
+  TriggerEventName: NA
+  TriggerEventFilter: NA
+  TriggerSourceContractABI: NA
+  TriggerPrice: NA
+  RecurringSourceContract: NA
+  RecurringChainID: NA
+  RecurringEventName: NA
+  RecurringEventFilter: NA
+  RecurringSourceContractABI: NA
+  RecurringPrice: NA
+  RepeatEvery: NA
+  ExecuteAfter: BL76763500
+  ExpiresIn: 1789646400
+  Meta: NA
+  ActionStatusNotificationPOSTURL:  
+  ActionStatusNotificationAPIKey: NA
+Actions:
+  - Name: telegram
+    Type: post
+    APIEndpoint: https://api.telegram.org/<bot token>/sendMessage
+    APIPayload:
+      chat_id: '<chat id>'
+      text: Polygon has reached to the desired block number 76763500
+    TargetContract: NA
+    TargetFunction: NA
+    TargetParams: 
+    ChainID: NA
+    EncodedABI: NA
+    Bytecode: NA
+    EncodedGoContract: NA
+    Metadata: NA
+    RetriesUntilSuccess: 5
+Execution:
+  Mode: parallel
